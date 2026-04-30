@@ -1,0 +1,13 @@
+{
+  "name": "playwright-bstack-feature-parity",
+  "version": "1.0.0",
+  "description": "Phase 2 feature-parity audit for BrowserStack on Playwright. Builds on the prior session-capability audit (yashraj-browserstack/playwright-bstack-cap-audit) and adds Playwright-runtime-relevant feature checks.",
+  "scripts": {
+    "audit": "node runner.js",
+    "report": "node build-report.js"
+  },
+  "devDependencies": {
+    "playwright": "1.42.1",
+    "exceljs": "^4.4.0"
+  }
+}

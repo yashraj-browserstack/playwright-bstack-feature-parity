@@ -1,0 +1,10 @@
+node_modules/
+feature-parity-report.json
+feature-parity-report.xlsx
+audit-run*.log
+.env
+.env.*
+.DS_Store
+*.swp
+.idea/
+.vscode/
